@@ -1,15 +1,15 @@
 {
- "run_ts": 1797204470,
- "run_at": "2026-12-13T23:27:50Z",
+ "run_ts": 1797245838,
+ "run_at": "2026-12-14T10:57:18Z",
  "product": "ETH-USD",
  "error": null,
- "n_new_candles": 934,
- "n_processed": 934,
+ "n_new_candles": 690,
+ "n_processed": 690,
  "replay": false,
  "replay_reason": null,
  "fetch_error": null,
  "x_fetch_error": null,
- "x_last_ts": 1797204360,
- "last_candle_ts": 1797204360,
- "duration_s": 17.7
+ "x_last_ts": 1797245760,
+ "last_candle_ts": 1797245760,
+ "duration_s": 23.8
 }
