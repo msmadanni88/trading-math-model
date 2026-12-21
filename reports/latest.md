@@ -1,7 +1,7 @@
 # ETH-USD 60s candle generator - report
 
-- generated: 2026-12-20 22:53 UTC
-- last closed candle: 2026-12-20 22:53 UTC (staleness 0.6 min)
+- generated: 2026-12-21 01:47 UTC
+- last closed candle: 2026-12-21 01:47 UTC (staleness 0.6 min)
 - this generation of the models went live: 2026-10-03 20:04 UTC (numbers for earlier days are a replay of history, minute by minute, with only the past visible)
 
 ## Goal keeper alerts
@@ -14,36 +14,36 @@ win rate (predictions judged) [90% interval, resampling whole days]. `colour_con
 
 | layer | last day | 7 days | 30 days | all | since go-live | today so far | chance | trend |
 |---|---|---|---|---|---|---|---|---|
-| chain_end_side | 0.494 (89) | 0.498 (665) [0.486, 0.510] | 0.501 (2870) [0.488, 0.513] | 0.511 (10447) [0.503, 0.520] | 0.511 (7475) [0.501, 0.522] | 0.467 (90) | 0.500 | flat +0.009 (noise 0.027) |
-| colour_clear | 0.557 (614) | 0.549 (5275) [0.544, 0.554] | 0.548 (23166) [0.542, 0.553] | 0.531 (85393) [0.527, 0.535] | 0.545 (61155) [0.541, 0.548] | 0.524 (674) | 0.500 | flat +0.005 (noise 0.010) |
-| colour_confident | 0.610 (146) | 0.603 (974) [0.581, 0.628] | 0.576 (4478) [0.566, 0.587] | 0.582 (11388) [0.575, 0.590] | 0.582 (11388) [0.575, 0.590] | 0.692 (65) | 0.500 | flat +0.019 (noise 0.023) |
-| colour_next | 0.538 (1302) | 0.537 (9900) [0.532, 0.542] | 0.533 (42905) [0.529, 0.537] | 0.522 (155819) [0.519, 0.525] | 0.531 (111470) [0.529, 0.534] | 0.525 (1372) | 0.500 | flat +0.010 (noise 0.007) |
-| colour_path | 0.504 (18151) | 0.502 (138523) [0.498, 0.506] | 0.502 (600593) [0.501, 0.503] | 0.501 (2181389) [0.501, 0.502] | 0.502 (1560503) [0.501, 0.502] | 0.507 (19208) | 0.500 | flat +0.001 (noise 0.003) |
-| colour_strong | 0.627 (59) | 0.619 (286) [0.574, 0.667] | 0.591 (1248) [0.568, 0.614] | 0.612 (3061) [0.597, 0.625] | 0.612 (3061) [0.597, 0.625] | 1.000 (4) | 0.500 | flat +0.016 (noise 0.043) |
-| reversal_k13_next | 0.356 (45) | 0.347 (343) [0.310, 0.387] | 0.327 (1694) [0.307, 0.347] | 0.317 (6941) [0.308, 0.325] | 0.324 (4836) [0.315, 0.335] | 0.441 (34) | 0.079 | flat +0.056 (noise 0.034) |
-| reversal_k13_now | 0.628 (43) | 0.614 (326) [0.589, 0.643] | 0.589 (1507) [0.565, 0.612] | 0.577 (5591) [0.566, 0.588] | 0.575 (4119) [0.562, 0.589] | 0.729 (48) | 0.079 | flat +0.047 (noise 0.038) |
-| reversal_k3_next | 0.688 (96) | 0.617 (723) [0.592, 0.643] | 0.615 (3348) [0.602, 0.629] | 0.598 (9916) [0.590, 0.605] | 0.601 (7476) [0.592, 0.610] | 0.655 (113) | 0.296 | flat +0.016 (noise 0.025) |
-| reversal_k3_now | 0.977 (44) | 0.944 (408) [0.922, 0.965] | 0.936 (1916) [0.927, 0.945] | 0.935 (6437) [0.930, 0.940] | 0.933 (4674) [0.927, 0.939] | 0.930 (57) | 0.296 | flat +0.014 (noise 0.016) |
-| reversal_k5_next | 0.540 (100) | 0.509 (709) [0.484, 0.533] | 0.493 (2222) [0.474, 0.511] | 0.486 (8178) [0.477, 0.496] | 0.484 (6188) [0.473, 0.495] | 0.500 (176) | 0.189 | flat +0.045 (noise 0.029) |
-| reversal_k5_now | 0.881 (59) | 0.854 (377) [0.817, 0.891] | 0.828 (1704) [0.811, 0.845] | 0.820 (6007) [0.811, 0.829] | 0.813 (4396) [0.803, 0.823] | 0.873 (55) | 0.189 | flat +0.045 (noise 0.032) |
-| reversal_k8_next | 0.477 (44) | 0.433 (480) [0.410, 0.463] | 0.408 (2163) [0.389, 0.427] | 0.400 (8312) [0.391, 0.408] | 0.401 (6206) [0.391, 0.411] | 0.463 (41) | 0.122 | flat +0.058 (noise 0.031) |
-| reversal_k8_now | 0.829 (41) | 0.762 (328) [0.736, 0.790] | 0.711 (1607) [0.692, 0.730] | 0.699 (5766) [0.688, 0.710] | 0.694 (4179) [0.682, 0.706] | 0.891 (46) | 0.123 | up +0.075 (noise 0.034) |
-| overall | 0.510 (20014) | 0.507 (152782) [0.503, 0.511] | 0.507 (662529) [0.505, 0.508] | 0.505 (2404803) [0.504, 0.506] | 0.506 (1721522) [0.505, 0.507] | 0.512 (21240) | - | flat +0.002 (noise 0.003) |
+| chain_end_side | 0.453 (95) | 0.492 (664) [0.475, 0.508] | 0.496 (2869) [0.484, 0.509] | 0.511 (10542) [0.502, 0.519] | 0.510 (7570) [0.500, 0.521] | 0.143 (7) | 0.500 | flat +0.002 (noise 0.027) |
+| colour_clear | 0.518 (704) | 0.545 (5219) [0.536, 0.553] | 0.546 (23048) [0.540, 0.551] | 0.531 (86097) [0.526, 0.535] | 0.544 (61859) [0.541, 0.548] | 0.455 (55) | 0.500 | flat -0.000 (noise 0.010) |
+| colour_confident | 0.667 (69) | 0.596 (898) [0.580, 0.615] | 0.578 (4451) [0.567, 0.589] | 0.583 (11457) [0.575, 0.590] | 0.583 (11457) [0.575, 0.590] | 0.500 (10) | 0.500 | flat +0.001 (noise 0.023) |
+| colour_next | 0.520 (1439) | 0.533 (9910) [0.527, 0.538] | 0.532 (42906) [0.528, 0.536] | 0.522 (157258) [0.519, 0.525] | 0.531 (112909) [0.528, 0.534] | 0.514 (107) | 0.500 | flat +0.001 (noise 0.007) |
+| colour_path | 0.505 (20146) | 0.501 (138663) [0.497, 0.504] | 0.502 (600607) [0.501, 0.503] | 0.501 (2201535) [0.501, 0.502] | 0.502 (1580649) [0.501, 0.502] | 0.497 (1498) | 0.500 | flat -0.001 (noise 0.003) |
+| colour_strong | 1.000 (4) | 0.598 (244) [0.568, 0.630] | 0.592 (1238) [0.569, 0.615] | 0.612 (3065) [0.598, 0.625] | 0.612 (3065) [0.598, 0.625] | - | 0.500 | flat -0.021 (noise 0.043) |
+| reversal_k13_next | 0.441 (34) | 0.356 (345) [0.316, 0.396] | 0.328 (1670) [0.308, 0.350] | 0.318 (6975) [0.309, 0.326] | 0.325 (4870) [0.316, 0.336] | 0.000 (2) | 0.079 | flat +0.055 (noise 0.034) |
+| reversal_k13_now | 0.729 (48) | 0.627 (319) [0.591, 0.670] | 0.592 (1510) [0.569, 0.616] | 0.578 (5639) [0.567, 0.589] | 0.577 (4167) [0.564, 0.591] | 0.000 (2) | 0.079 | flat +0.043 (noise 0.038) |
+| reversal_k3_next | 0.661 (118) | 0.627 (742) [0.600, 0.653] | 0.619 (3306) [0.606, 0.632] | 0.598 (10034) [0.591, 0.606] | 0.602 (7594) [0.593, 0.611] | 0.857 (7) | 0.297 | flat +0.022 (noise 0.025) |
+| reversal_k3_now | 0.931 (58) | 0.941 (404) [0.920, 0.962] | 0.936 (1910) [0.927, 0.946] | 0.935 (6495) [0.931, 0.940] | 0.933 (4732) [0.927, 0.938] | 1.000 (2) | 0.296 | flat +0.008 (noise 0.017) |
+| reversal_k5_next | 0.497 (185) | 0.505 (817) [0.482, 0.528] | 0.492 (2360) [0.476, 0.510] | 0.487 (8363) [0.477, 0.496] | 0.484 (6373) [0.473, 0.496] | 0.533 (15) | 0.189 | flat +0.042 (noise 0.028) |
+| reversal_k5_now | 0.877 (57) | 0.860 (371) [0.822, 0.896] | 0.830 (1696) [0.812, 0.846] | 0.820 (6064) [0.812, 0.829] | 0.814 (4453) [0.804, 0.824] | 0.750 (4) | 0.189 | flat +0.052 (noise 0.032) |
+| reversal_k8_next | 0.476 (42) | 0.442 (457) [0.416, 0.473] | 0.410 (2120) [0.391, 0.430] | 0.400 (8354) [0.391, 0.408] | 0.401 (6248) [0.391, 0.412] | 0.250 (4) | 0.122 | up +0.063 (noise 0.031) |
+| reversal_k8_now | 0.896 (48) | 0.789 (318) [0.754, 0.829] | 0.716 (1596) [0.696, 0.737] | 0.701 (5814) [0.690, 0.712] | 0.696 (4227) [0.684, 0.709] | 0.667 (3) | 0.123 | up +0.102 (noise 0.033) |
+| overall | 0.510 (22270) | 0.506 (153010) [0.503, 0.509] | 0.507 (662550) [0.505, 0.508] | 0.505 (2427073) [0.504, 0.506] | 0.506 (1743792) [0.505, 0.507] | 0.498 (1651) | - | flat -0.000 (noise 0.003) |
 
-- colour caller: a colour call is confident / strong when |P(up) - 0.5| is at least [0.07575, 0.1155] (about [144, 36] calls a day); over its last 7 days: {'every_minute': 0.5343, 'levels': [{'threshold': 0.07575, 'calls_per_day': 140.7, 'win_rate': 0.5968}, {'threshold': 0.1155, 'calls_per_day': 35.4, 'win_rate': 0.5913}]}
-- cross-venue agent: OKX ETH-USDT-SWAP; its candle was there for 1.0 of the last 24 hours, the head that reads it made 1.0 of the predictions; colour right over 30 days with it: {'n': 42904, 'rate': 0.5325}, without it: None
+- colour caller: a colour call is confident / strong when |P(up) - 0.5| is at least [0.07519, 0.1146] (about [144, 36] calls a day); over its last 7 days: {'every_minute': 0.5328, 'levels': [{'threshold': 0.07519, 'calls_per_day': 140.8, 'win_rate': 0.5958}, {'threshold': 0.1146, 'calls_per_day': 34.0, 'win_rate': 0.5868}]}
+- cross-venue agent: OKX ETH-USDT-SWAP; its candle was there for 1.0 of the last 24 hours, the head that reads it made 1.0 of the predictions; colour right over 30 days with it: {'n': 42906, 'rate': 0.5323}, without it: None
 
 ## By market regime (last 30 days of the record)
 
 | regime | candles | candle score | colour right | confident colour right | 'turn is in' hit rate |
 |---|---|---|---|---|---|
-| volatility: calm | 15335 | 0.375 | 0.532 (15135) | 0.574 (2033) | 0.779 (2639) |
-| volatility: normal | 15335 | 0.384 | 0.531 (15282) | 0.587 (1510) | 0.775 (2383) |
-| volatility: wild | 15334 | 0.390 | 0.535 (15296) | 0.574 (1151) | 0.778 (2187) |
-| session: Asia 00-08 | 15360 | 0.382 | 0.528 (15299) | 0.572 (1618) | 0.789 (2351) |
-| session: Europe 08-13 | 9600 | 0.385 | 0.541 (9565) | 0.596 (1059) | 0.780 (1543) |
-| session: US 13-21 | 15351 | 0.386 | 0.536 (15177) | 0.593 (1437) | 0.757 (2446) |
-| session: late 21-24 | 5693 | 0.376 | 0.525 (5672) | 0.524 (580) | 0.800 (869) |
+| volatility: calm | 14913 | 0.375 | 0.532 (14715) | 0.573 (1982) | 0.776 (2566) |
+| volatility: normal | 14914 | 0.384 | 0.530 (14862) | 0.588 (1453) | 0.785 (2279) |
+| volatility: wild | 14911 | 0.390 | 0.535 (14874) | 0.573 (1122) | 0.779 (2110) |
+| session: Asia 00-08 | 14987 | 0.382 | 0.528 (14926) | 0.576 (1571) | 0.790 (2273) |
+| session: Europe 08-13 | 9300 | 0.385 | 0.541 (9267) | 0.594 (1013) | 0.778 (1494) |
+| session: US 13-21 | 14871 | 0.386 | 0.536 (14698) | 0.591 (1399) | 0.761 (2334) |
+| session: late 21-24 | 5580 | 0.376 | 0.521 (5560) | 0.519 (574) | 0.804 (854) |
 
 ## The goal: generated candle vs real candle
 
@@ -51,122 +51,122 @@ score = 0.5 x body overlap + 0.5 x range overlap (1.0 = identical candle). `site
 
 | window | n | site score | full score | repeat | typical | site colour right | site body IoU | site range IoU | body size ratio |
 |---|---|---|---|---|---|---|---|---|---|
-| 1h | 60 | 0.382 | 0.382 | 0.311 | 0.311 | 0.567 | 0.294 | 0.469 | 1.192 |
-| 6h | 360 | 0.374 | 0.374 | 0.274 | 0.319 | 0.517 | 0.255 | 0.492 | 1.116 |
-| 24h | 1440 | 0.373 | 0.369 | 0.269 | 0.310 | 0.523 | 0.263 | 0.482 | 1.077 |
-| 7d | 10080 | 0.380 | 0.375 | 0.304 | 0.339 | 0.534 | 0.265 | 0.495 | 1.254 |
-| 30d | 43200 | 0.383 | 0.377 | 0.297 | 0.332 | 0.533 | 0.265 | 0.500 | 1.230 |
+| 1h | 60 | 0.389 | 0.406 | 0.267 | 0.267 | 0.550 | 0.270 | 0.508 | 1.162 |
+| 6h | 360 | 0.369 | 0.386 | 0.271 | 0.293 | 0.486 | 0.245 | 0.493 | 1.099 |
+| 24h | 1440 | 0.370 | 0.371 | 0.266 | 0.308 | 0.518 | 0.258 | 0.482 | 1.103 |
+| 7d | 10080 | 0.380 | 0.375 | 0.303 | 0.338 | 0.533 | 0.265 | 0.495 | 1.250 |
+| 30d | 43200 | 0.383 | 0.377 | 0.297 | 0.332 | 0.532 | 0.265 | 0.500 | 1.228 |
 
 ## Every candle of the 15-candle chain, judged from its own open (score / colour right / 90% range held the close)
 
-- 1h: 1: 0.382 / 0.567 / 0.917; 2: 0.334 / 0.417 / 0.833; 3: 0.358 / 0.467 / 0.783; 4: 0.340 / 0.483 / 0.800; 5: 0.361 / 0.550 / 0.767; 6: 0.368 / 0.467 / 0.750; 7: 0.350 / 0.483 / 0.767; 8: 0.344 / 0.483 / 0.783; 9: 0.373 / 0.567 / 0.783; 10: 0.355 / 0.500 / 0.750; 11: 0.375 / 0.567 / 0.767; 12: 0.361 / 0.583 / 0.767; 13: 0.321 / 0.433 / 0.783; 14: 0.343 / 0.533 / 0.800; 15: 0.331 / 0.433 / 0.783
-- 6h: 1: 0.374 / 0.517 / 0.911; 2: 0.356 / 0.472 / 0.864; 3: 0.372 / 0.528 / 0.858; 4: 0.355 / 0.481 / 0.861; 5: 0.359 / 0.489 / 0.858; 6: 0.362 / 0.447 / 0.861; 7: 0.371 / 0.533 / 0.858; 8: 0.361 / 0.494 / 0.847; 9: 0.371 / 0.539 / 0.847; 10: 0.355 / 0.492 / 0.831; 11: 0.360 / 0.528 / 0.828; 12: 0.361 / 0.519 / 0.833; 13: 0.364 / 0.531 / 0.847; 14: 0.362 / 0.528 / 0.872; 15: 0.358 / 0.472 / 0.850
-- 24h: 1: 0.373 / 0.523 / 0.901; 2: 0.352 / 0.477 / 0.915; 3: 0.365 / 0.516 / 0.916; 4: 0.354 / 0.483 / 0.912; 5: 0.362 / 0.511 / 0.912; 6: 0.357 / 0.486 / 0.956; 7: 0.357 / 0.516 / 0.912; 8: 0.361 / 0.512 / 0.911; 9: 0.363 / 0.532 / 0.949; 10: 0.358 / 0.514 / 0.907; 11: 0.360 / 0.507 / 0.901; 12: 0.358 / 0.514 / 0.901; 13: 0.360 / 0.514 / 0.899; 14: 0.358 / 0.511 / 0.901; 15: 0.355 / 0.497 / 0.899
-- 7d: 1: 0.380 / 0.534 / 0.896; 2: 0.367 / 0.503 / 0.902; 3: 0.366 / 0.496 / 0.906; 4: 0.364 / 0.496 / 0.895; 5: 0.366 / 0.501 / 0.914; 6: 0.365 / 0.495 / 0.908; 7: 0.364 / 0.502 / 0.895; 8: 0.365 / 0.507 / 0.895; 9: 0.365 / 0.507 / 0.909; 10: 0.365 / 0.505 / 0.895; 11: 0.362 / 0.500 / 0.893; 12: 0.365 / 0.509 / 0.904; 13: 0.365 / 0.507 / 0.896; 14: 0.362 / 0.496 / 0.900; 15: 0.363 / 0.494 / 0.899
-- 30d: 1: 0.383 / 0.533 / 0.897; 2: 0.368 / 0.495 / 0.900; 3: 0.370 / 0.505 / 0.901; 4: 0.367 / 0.499 / 0.900; 5: 0.369 / 0.502 / 0.900; 6: 0.366 / 0.497 / 0.900; 7: 0.366 / 0.504 / 0.900; 8: 0.366 / 0.505 / 0.900; 9: 0.366 / 0.505 / 0.900; 10: 0.366 / 0.505 / 0.900; 11: 0.366 / 0.506 / 0.899; 12: 0.365 / 0.503 / 0.899; 13: 0.364 / 0.503 / 0.899; 14: 0.363 / 0.500 / 0.899; 15: 0.364 / 0.500 / 0.899
+- 1h: 1: 0.389 / 0.550 / 0.833; 2: 0.376 / 0.600 / 0.933; 3: 0.403 / 0.517 / 0.933; 4: 0.395 / 0.567 / 0.950; 5: 0.379 / 0.500 / 0.933; 6: 0.356 / 0.383 / 0.950; 7: 0.422 / 0.650 / 0.933; 8: 0.336 / 0.317 / 0.933; 9: 0.397 / 0.583 / 0.950; 10: 0.378 / 0.500 / 0.967; 11: 0.361 / 0.350 / 0.967; 12: 0.364 / 0.500 / 0.967; 13: 0.377 / 0.483 / 0.967; 14: 0.372 / 0.450 / 0.950; 15: 0.352 / 0.400 / 0.950
+- 6h: 1: 0.369 / 0.486 / 0.881; 2: 0.374 / 0.528 / 0.867; 3: 0.369 / 0.475 / 0.850; 4: 0.371 / 0.519 / 0.858; 5: 0.360 / 0.475 / 0.842; 6: 0.366 / 0.458 / 0.850; 7: 0.383 / 0.569 / 0.831; 8: 0.346 / 0.417 / 0.825; 9: 0.374 / 0.531 / 0.836; 10: 0.361 / 0.500 / 0.817; 11: 0.360 / 0.453 / 0.822; 12: 0.361 / 0.503 / 0.839; 13: 0.366 / 0.506 / 0.861; 14: 0.361 / 0.489 / 0.886; 15: 0.359 / 0.481 / 0.864
+- 24h: 1: 0.370 / 0.518 / 0.903; 2: 0.356 / 0.491 / 0.912; 3: 0.365 / 0.520 / 0.910; 4: 0.358 / 0.494 / 0.910; 5: 0.363 / 0.510 / 0.908; 6: 0.356 / 0.482 / 0.949; 7: 0.362 / 0.526 / 0.903; 8: 0.359 / 0.498 / 0.903; 9: 0.363 / 0.530 / 0.940; 10: 0.357 / 0.513 / 0.900; 11: 0.358 / 0.495 / 0.896; 12: 0.358 / 0.515 / 0.898; 13: 0.361 / 0.515 / 0.898; 14: 0.358 / 0.506 / 0.899; 15: 0.356 / 0.498 / 0.895
+- 7d: 1: 0.380 / 0.533 / 0.895; 2: 0.368 / 0.504 / 0.901; 3: 0.366 / 0.497 / 0.906; 4: 0.364 / 0.496 / 0.901; 5: 0.366 / 0.499 / 0.914; 6: 0.364 / 0.493 / 0.907; 7: 0.364 / 0.504 / 0.900; 8: 0.364 / 0.504 / 0.900; 9: 0.365 / 0.508 / 0.908; 10: 0.364 / 0.505 / 0.900; 11: 0.362 / 0.498 / 0.899; 12: 0.365 / 0.508 / 0.903; 13: 0.364 / 0.506 / 0.900; 14: 0.361 / 0.495 / 0.900; 15: 0.363 / 0.493 / 0.900
+- 30d: 1: 0.383 / 0.532 / 0.897; 2: 0.368 / 0.496 / 0.900; 3: 0.370 / 0.505 / 0.900; 4: 0.367 / 0.500 / 0.900; 5: 0.369 / 0.502 / 0.900; 6: 0.366 / 0.497 / 0.900; 7: 0.366 / 0.504 / 0.900; 8: 0.366 / 0.504 / 0.900; 9: 0.366 / 0.505 / 0.900; 10: 0.366 / 0.505 / 0.899; 11: 0.366 / 0.505 / 0.899; 12: 0.365 / 0.503 / 0.899; 13: 0.365 / 0.502 / 0.899; 14: 0.363 / 0.500 / 0.899; 15: 0.364 / 0.500 / 0.899
 
 ## The fixed record: the chain frozen at the start of every 15 minutes, compared at its real price level
 
-- 1h: match 0.088 (body 0.048, range 0.129); 'price stays where it was' would score 0.084; colour right 0.433; typical miss of the close 15.6 bp; chain ended on the right side - of 0 chains; n=60
-- 6h: match 0.124 (body 0.076, range 0.173); 'price stays where it was' would score 0.133; colour right 0.489; typical miss of the close 11.0 bp; chain ended on the right side 0.500 of 24 chains; n=360
-- 24h: match 0.111 (body 0.073, range 0.149); 'price stays where it was' would score 0.129; colour right 0.500; typical miss of the close 12.3 bp; chain ended on the right side 0.474 of 95 chains; n=1440
-- 7d: match 0.120 (body 0.077, range 0.163); 'price stays where it was' would score 0.130; colour right 0.502; typical miss of the close 14.2 bp; chain ended on the right side 0.498 of 664 chains; n=10080
-- 30d: match 0.123 (body 0.079, range 0.166); 'price stays where it was' would score 0.136; colour right 0.502; typical miss of the close 14.2 bp; chain ended on the right side 0.497 of 2869 chains; n=43200
-- by candle of the chain (match / typical miss of the close in bp): 1: 0.371 / 7.8; 2: 0.196 / 8.7; 3: 0.162 / 10.8; 4: 0.129 / 11.7; 5: 0.117 / 12.4; 6: 0.120 / 14.0; 7: 0.107 / 14.5; 8: 0.100 / 16.1; 9: 0.089 / 16.5; 10: 0.080 / 18.1; 11: 0.082 / 17.9; 12: 0.078 / 18.5; 13: 0.074 / 18.8; 14: 0.069 / 19.6; 15: 0.064 / 20.0
+- 1h: match 0.127 (body 0.073, range 0.182); 'price stays where it was' would score 0.195; colour right 0.400; typical miss of the close 17.0 bp; chain ended on the right side - of 0 chains; n=60
+- 6h: match 0.110 (body 0.068, range 0.152); 'price stays where it was' would score 0.139; colour right 0.458; typical miss of the close 14.5 bp; chain ended on the right side 0.333 of 24 chains; n=360
+- 24h: match 0.111 (body 0.072, range 0.150); 'price stays where it was' would score 0.134; colour right 0.505; typical miss of the close 12.8 bp; chain ended on the right side 0.432 of 95 chains; n=1440
+- 7d: match 0.120 (body 0.077, range 0.163); 'price stays where it was' would score 0.131; colour right 0.499; typical miss of the close 14.3 bp; chain ended on the right side 0.491 of 664 chains; n=10080
+- 30d: match 0.123 (body 0.079, range 0.166); 'price stays where it was' would score 0.136; colour right 0.502; typical miss of the close 14.3 bp; chain ended on the right side 0.496 of 2869 chains; n=43200
+- by candle of the chain (match / typical miss of the close in bp): 1: 0.371 / 7.7; 2: 0.196 / 8.7; 3: 0.163 / 10.8; 4: 0.130 / 11.7; 5: 0.117 / 12.4; 6: 0.120 / 14.1; 7: 0.107 / 14.5; 8: 0.099 / 16.2; 9: 0.090 / 16.6; 10: 0.080 / 18.1; 11: 0.082 / 17.9; 12: 0.078 / 18.5; 13: 0.073 / 18.9; 14: 0.069 / 19.7; 15: 0.064 / 20.1
 
 ## Reversal agents
 
 - a swing point of size K = highest high / lowest low of K candles on each side
 - `now`: the turn is in (a swing point at the candle that just closed, give or take one); `next`: a turn is coming (a swing point in one of the next three candles). A call is a hit if that happens.
 - an agent picks its own confidence threshold: the best hit rate of its last 7 days among thresholds that keep 48 calls a day
-- **K=3**: model 1796860800, labels learned 201287, probability skill vs chance 0.2636, widened contest next: False
-  - now: threshold 0.8462, hit rate recent 0.9434 / long run 0.9377
-    - 6h: 14 calls (57 a day), hit rate 0.929, chance 0.289, naive rule 0.527, lift 3.22x
-    - 24h: 59 calls (59 a day), hit rate 0.932, chance 0.311, naive rule 0.547, lift 3.00x
-    - 7d: 405 calls (58 a day), hit rate 0.941, chance 0.312, naive rule 0.542, lift 3.01x
-    - 30d: 1910 calls (64 a day), hit rate 0.936, chance 0.304, naive rule 0.526, lift 3.08x
-  - next: threshold 0.5638, hit rate recent 0.6514 / long run 0.6256
-    - 6h: 18 calls (73 a day), hit rate 0.722, chance 0.289, lift 2.50x
-    - 24h: 118 calls (118 a day), hit rate 0.653, chance 0.311, lift 2.10x
-    - 7d: 737 calls (105 a day), hit rate 0.626, chance 0.312, lift 2.00x
+- **K=3**: model 1796860800, labels learned 201461, probability skill vs chance 0.2628, widened contest next: False
+  - now: threshold 0.8455, hit rate recent 0.9462 / long run 0.938
+    - 6h: 11 calls (45 a day), hit rate 0.909, chance 0.300, naive rule 0.559, lift 3.03x
+    - 24h: 54 calls (54 a day), hit rate 0.944, chance 0.313, naive rule 0.556, lift 3.02x
+    - 7d: 402 calls (57 a day), hit rate 0.940, chance 0.314, naive rule 0.546, lift 3.00x
+    - 30d: 1911 calls (64 a day), hit rate 0.936, chance 0.304, naive rule 0.527, lift 3.08x
+  - next: threshold 0.5588, hit rate recent 0.6849 / long run 0.6297
+    - 6h: 20 calls (81 a day), hit rate 0.750, chance 0.300, lift 2.50x
+    - 24h: 117 calls (117 a day), hit rate 0.675, chance 0.313, lift 2.16x
+    - 7d: 742 calls (106 a day), hit rate 0.629, chance 0.314, lift 2.01x
     - 30d: 3305 calls (110 a day), hit rate 0.619, chance 0.304, lift 2.04x
-  - now, what each threshold would give (threshold: calls a day, hit rate): 0.30: 562, 0.518; 0.35: 535, 0.542; 0.40: 506, 0.566; 0.45: 455, 0.613; 0.50: 395, 0.667; 0.55: 344, 0.719; 0.60: 296, 0.763; 0.65: 244, 0.800; 0.70: 191, 0.838; 0.75: 144, 0.877; 0.80: 98, 0.912; 0.85: 44, 0.950; 0.90: 1, 0.930
-  - next, what each threshold would give (threshold: calls a day, hit rate): 0.30: 604, 0.440; 0.35: 508, 0.483; 0.40: 410, 0.523; 0.45: 326, 0.557; 0.50: 234, 0.581; 0.55: 111, 0.616; 0.60: 25, 0.624; 0.65: 3, 0.686
-- **K=5**: model 1797552000, labels learned 201285, probability skill vs chance 0.2511, widened contest next: False
-  - now: threshold 0.6935, hit rate recent 0.8595 / long run 0.8365
-    - 6h: 18 calls (73 a day), hit rate 0.833, chance 0.198, naive rule 0.462, lift 4.20x
-    - 24h: 57 calls (57 a day), hit rate 0.877, chance 0.202, naive rule 0.457, lift 4.33x
-    - 7d: 371 calls (53 a day), hit rate 0.860, chance 0.203, naive rule 0.466, lift 4.23x
-    - 30d: 1696 calls (57 a day), hit rate 0.830, chance 0.194, naive rule 0.441, lift 4.27x
-  - next: threshold 0.3937, hit rate recent 0.5302 / long run 0.5004
-    - 6h: 48 calls (196 a day), hit rate 0.562, chance 0.198, lift 2.84x
-    - 24h: 184 calls (185 a day), hit rate 0.500, chance 0.202, lift 2.47x
-    - 7d: 809 calls (116 a day), hit rate 0.506, chance 0.203, lift 2.49x
-    - 30d: 2352 calls (78 a day), hit rate 0.493, chance 0.194, lift 2.54x
-  - now, what each threshold would give (threshold: calls a day, hit rate): 0.30: 422, 0.439; 0.35: 378, 0.477; 0.40: 311, 0.540; 0.45: 250, 0.601; 0.50: 192, 0.652; 0.55: 146, 0.703; 0.60: 114, 0.743; 0.65: 86, 0.782; 0.70: 55, 0.834; 0.75: 24, 0.865; 0.80: 2, 0.924
-  - next, what each threshold would give (threshold: calls a day, hit rate): 0.30: 347, 0.403; 0.35: 262, 0.441; 0.40: 167, 0.477; 0.45: 71, 0.504; 0.50: 18, 0.545; 0.55: 4, 0.472; 0.60: 0, 0.500
-- **K=8**: model 1797638400, labels learned 201282, probability skill vs chance 0.2379, widened contest next: False
-  - now: threshold 0.5718, hit rate recent 0.8412 / long run 0.7359
-    - 6h: 14 calls (58 a day), hit rate 0.929, chance 0.137, naive rule 0.453, lift 6.77x
-    - 24h: 49 calls (49 a day), hit rate 0.898, chance 0.129, naive rule 0.397, lift 6.94x
-    - 7d: 318 calls (45 a day), hit rate 0.789, chance 0.138, naive rule 0.416, lift 5.70x
+  - now, what each threshold would give (threshold: calls a day, hit rate): 0.30: 562, 0.518; 0.35: 534, 0.543; 0.40: 506, 0.567; 0.45: 455, 0.614; 0.50: 395, 0.668; 0.55: 344, 0.720; 0.60: 296, 0.764; 0.65: 244, 0.801; 0.70: 191, 0.839; 0.75: 145, 0.877; 0.80: 98, 0.912; 0.85: 44, 0.951; 0.90: 1, 0.930
+  - next, what each threshold would give (threshold: calls a day, hit rate): 0.30: 604, 0.441; 0.35: 508, 0.483; 0.40: 411, 0.523; 0.45: 326, 0.558; 0.50: 235, 0.581; 0.55: 112, 0.616; 0.60: 25, 0.624; 0.65: 3, 0.686
+- **K=5**: model 1797552000, labels learned 201459, probability skill vs chance 0.2473, widened contest next: False
+  - now: threshold 0.6931, hit rate recent 0.8564 / long run 0.8365
+    - 6h: 16 calls (65 a day), hit rate 0.750, chance 0.193, naive rule 0.453, lift 3.89x
+    - 24h: 57 calls (57 a day), hit rate 0.860, chance 0.204, naive rule 0.465, lift 4.22x
+    - 7d: 370 calls (53 a day), hit rate 0.857, chance 0.204, naive rule 0.469, lift 4.20x
+    - 30d: 1697 calls (57 a day), hit rate 0.829, chance 0.194, naive rule 0.441, lift 4.26x
+  - next: threshold 0.393, hit rate recent 0.5227 / long run 0.5004
+    - 6h: 49 calls (200 a day), hit rate 0.510, chance 0.193, lift 2.65x
+    - 24h: 187 calls (188 a day), hit rate 0.508, chance 0.204, lift 2.49x
+    - 7d: 819 calls (117 a day), hit rate 0.508, chance 0.204, lift 2.49x
+    - 30d: 2374 calls (79 a day), hit rate 0.492, chance 0.194, lift 2.53x
+  - now, what each threshold would give (threshold: calls a day, hit rate): 0.30: 422, 0.439; 0.35: 378, 0.478; 0.40: 311, 0.541; 0.45: 250, 0.602; 0.50: 193, 0.653; 0.55: 147, 0.703; 0.60: 115, 0.743; 0.65: 86, 0.781; 0.70: 55, 0.834; 0.75: 24, 0.866; 0.80: 2, 0.924
+  - next, what each threshold would give (threshold: calls a day, hit rate): 0.30: 348, 0.403; 0.35: 262, 0.441; 0.40: 167, 0.477; 0.45: 71, 0.504; 0.50: 18, 0.545; 0.55: 4, 0.472; 0.60: 0, 0.500
+- **K=8**: model 1797638400, labels learned 201456, probability skill vs chance 0.2332, widened contest next: False
+  - now: threshold 0.5705, hit rate recent 0.8373 / long run 0.7364
+    - 6h: 12 calls (49 a day), hit rate 0.833, chance 0.126, naive rule 0.400, lift 6.63x
+    - 24h: 47 calls (47 a day), hit rate 0.872, chance 0.126, naive rule 0.389, lift 6.95x
+    - 7d: 314 calls (45 a day), hit rate 0.790, chance 0.138, naive rule 0.417, lift 5.72x
     - 30d: 1596 calls (53 a day), hit rate 0.716, chance 0.128, naive rule 0.379, lift 5.61x
-  - next: threshold 0.3805, hit rate recent 0.4717 / long run 0.4187
-    - 6h: 9 calls (37 a day), hit rate 0.556, chance 0.137, lift 4.05x
-    - 24h: 43 calls (43 a day), hit rate 0.465, chance 0.129, lift 3.60x
-    - 7d: 459 calls (66 a day), hit rate 0.438, chance 0.138, lift 3.16x
-    - 30d: 2121 calls (71 a day), hit rate 0.410, chance 0.128, lift 3.21x
-  - now, what each threshold would give (threshold: calls a day, hit rate): 0.30: 280, 0.420; 0.35: 225, 0.474; 0.40: 168, 0.535; 0.45: 122, 0.589; 0.50: 91, 0.636; 0.55: 70, 0.677; 0.60: 48, 0.726; 0.65: 28, 0.764; 0.70: 12, 0.783; 0.75: 0, 0.714
-  - next, what each threshold would give (threshold: calls a day, hit rate): 0.30: 172, 0.365; 0.35: 94, 0.400; 0.40: 36, 0.425; 0.45: 10, 0.485; 0.50: 2, 0.529; 0.55: 0, 0.600
-- **K=13**: model 1796515200, labels learned 201277, probability skill vs chance 0.2237, widened contest next: False
-  - now: threshold 0.4754, hit rate recent 0.6768 / long run 0.6009
-    - 6h: 14 calls (58 a day), hit rate 0.786, chance 0.088, naive rule 0.460, lift 8.89x
-    - 24h: 51 calls (52 a day), hit rate 0.745, chance 0.081, naive rule 0.365, lift 9.15x
-    - 7d: 321 calls (46 a day), hit rate 0.629, chance 0.093, naive rule 0.380, lift 6.77x
-    - 30d: 1512 calls (50 a day), hit rate 0.593, chance 0.083, naive rule 0.331, lift 7.14x
-  - next: threshold 0.3188, hit rate recent 0.4085 / long run 0.333
-    - 6h: 6 calls (25 a day), hit rate 0.500, chance 0.088, lift 5.66x
-    - 24h: 34 calls (34 a day), hit rate 0.441, chance 0.081, lift 5.42x
-    - 7d: 346 calls (50 a day), hit rate 0.355, chance 0.093, lift 3.83x
-    - 30d: 1671 calls (56 a day), hit rate 0.329, chance 0.083, lift 3.96x
-  - now, what each threshold would give (threshold: calls a day, hit rate): 0.30: 162, 0.406; 0.35: 114, 0.472; 0.40: 80, 0.531; 0.45: 59, 0.570; 0.50: 41, 0.605; 0.55: 26, 0.648; 0.60: 12, 0.657; 0.65: 3, 0.667
-  - next, what each threshold would give (threshold: calls a day, hit rate): 0.30: 63, 0.321; 0.35: 22, 0.365; 0.40: 5, 0.392; 0.45: 1, 0.435
+  - next: threshold 0.3801, hit rate recent 0.4657 / long run 0.4185
+    - 6h: 12 calls (49 a day), hit rate 0.500, chance 0.126, lift 3.98x
+    - 24h: 40 calls (40 a day), hit rate 0.425, chance 0.126, lift 3.39x
+    - 7d: 449 calls (64 a day), hit rate 0.443, chance 0.138, lift 3.21x
+    - 30d: 2119 calls (71 a day), hit rate 0.409, chance 0.128, lift 3.20x
+  - now, what each threshold would give (threshold: calls a day, hit rate): 0.30: 280, 0.419; 0.35: 225, 0.474; 0.40: 169, 0.535; 0.45: 122, 0.589; 0.50: 91, 0.635; 0.55: 70, 0.676; 0.60: 48, 0.725; 0.65: 28, 0.763; 0.70: 12, 0.784; 0.75: 0, 0.714
+  - next, what each threshold would give (threshold: calls a day, hit rate): 0.30: 172, 0.364; 0.35: 94, 0.399; 0.40: 36, 0.423; 0.45: 10, 0.483; 0.50: 2, 0.529; 0.55: 0, 0.600
+- **K=13**: model 1796515200, labels learned 201451, probability skill vs chance 0.2171, widened contest next: False
+  - now: threshold 0.475, hit rate recent 0.6544 / long run 0.5989
+    - 6h: 10 calls (42 a day), hit rate 0.600, chance 0.075, naive rule 0.338, lift 7.96x
+    - 24h: 46 calls (46 a day), hit rate 0.674, chance 0.077, naive rule 0.346, lift 8.73x
+    - 7d: 315 calls (45 a day), hit rate 0.622, chance 0.092, naive rule 0.379, lift 6.73x
+    - 30d: 1509 calls (50 a day), hit rate 0.590, chance 0.083, naive rule 0.330, lift 7.13x
+  - next: threshold 0.3185, hit rate recent 0.395 / long run 0.3319
+    - 6h: 6 calls (25 a day), hit rate 0.333, chance 0.075, lift 4.42x
+    - 24h: 33 calls (33 a day), hit rate 0.424, chance 0.077, lift 5.50x
+    - 7d: 340 calls (49 a day), hit rate 0.353, chance 0.092, lift 3.82x
+    - 30d: 1669 calls (56 a day), hit rate 0.327, chance 0.083, lift 3.95x
+  - now, what each threshold would give (threshold: calls a day, hit rate): 0.30: 162, 0.406; 0.35: 114, 0.470; 0.40: 80, 0.529; 0.45: 59, 0.568; 0.50: 41, 0.602; 0.55: 26, 0.645; 0.60: 12, 0.656; 0.65: 3, 0.667
+  - next, what each threshold would give (threshold: calls a day, hit rate): 0.30: 63, 0.320; 0.35: 22, 0.362; 0.40: 5, 0.387; 0.45: 1, 0.435
 
 ## Probability quality (full model)
 
 | window | pinball x1e5 | skill vs empirical | cov 90% | cov 50% | Brier | dir acc | vol corr |
 |---|---|---|---|---|---|---|---|
-| 1h | 27.814 | 5.11% | 0.933 | 0.467 | 0.250 | 0.517 | 0.460 |
-| 6h | 19.448 | 2.62% | 0.917 | 0.506 | 0.250 | 0.500 | 0.373 |
-| 24h | 19.657 | 3.08% | 0.897 | 0.463 | 0.250 | 0.516 | 0.386 |
-| 7d | 23.027 | 3.07% | 0.901 | 0.501 | 0.250 | 0.511 | 0.507 |
-| 30d | 24.802 | 3.99% | 0.901 | 0.500 | 0.250 | 0.515 | 0.691 |
+| 1h | 26.488 | 2.12% | 0.833 | 0.483 | 0.250 | 0.533 | 0.328 |
+| 6h | 22.854 | 2.56% | 0.886 | 0.475 | 0.251 | 0.508 | 0.360 |
+| 24h | 20.603 | 3.18% | 0.898 | 0.477 | 0.250 | 0.516 | 0.383 |
+| 7d | 23.120 | 3.06% | 0.901 | 0.500 | 0.250 | 0.512 | 0.506 |
+| 30d | 24.827 | 3.97% | 0.900 | 0.500 | 0.250 | 0.515 | 0.691 |
 
 ## Per-agent pinball loss x1e5
 
 | window | empirical | ewma | garch | har | bocpd | hmm | online_qr | lgbm | ensemble | calibrated |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1h | 29.311 | 29.575 | 27.964 | 28.296 | 29.750 | 27.812 | 28.057 | 28.054 | 27.931 | 27.814 |
-| 6h | 19.971 | 19.933 | 19.524 | 19.762 | 20.661 | 19.653 | 19.555 | 19.485 | 19.508 | 19.448 |
-| 24h | 20.281 | 20.018 | 19.826 | 19.719 | 20.717 | 19.937 | 19.695 | 19.561 | 19.595 | 19.657 |
-| 7d | 23.757 | 23.320 | 23.317 | 23.053 | 23.778 | 23.403 | 23.028 | 22.938 | 22.986 | 23.027 |
-| 30d | 25.834 | 25.097 | 25.045 | 24.835 | 25.467 | 25.331 | 24.790 | 24.736 | 24.760 | 24.802 |
+| 1h | 27.062 | 26.797 | 27.036 | 26.608 | 27.238 | 27.089 | 26.266 | 26.207 | 26.381 | 26.488 |
+| 6h | 23.455 | 23.383 | 23.029 | 22.971 | 23.909 | 22.960 | 22.961 | 22.862 | 22.836 | 22.854 |
+| 24h | 21.280 | 20.994 | 20.807 | 20.690 | 21.670 | 20.883 | 20.695 | 20.540 | 20.558 | 20.603 |
+| 7d | 23.849 | 23.410 | 23.407 | 23.144 | 23.868 | 23.494 | 23.122 | 23.030 | 23.077 | 23.120 |
+| 30d | 25.853 | 25.122 | 25.071 | 24.859 | 25.492 | 25.356 | 24.815 | 24.761 | 24.784 | 24.827 |
 
 ## Next candle
 
-- candle starting 2026-12-20 22:53 UTC, last close 1521.83
-- P(up) 0.4894, return quantiles (bp): {'05': -19.433, '10': -13.555, '25': -7.287, '40': -3.114, '50': -0.244, '60': 2.142, '75': 6.392, '90': 12.58, '95': 17.272}
-- changepoint probability 0.0764, regime age 23.2 min
-- agent weights: empirical 0.004, ewma 0.016, garch 0.115, har 0.167, bocpd 0.003, hmm 0.075, online_qr 0.180, lgbm 0.440
+- candle starting 2026-12-21 01:47 UTC, last close 1515.27
+- P(up) 0.5047, return quantiles (bp): {'05': -13.717, '10': -9.562, '25': -5.076, '40': -2.296, '50': 0.128, '60': 1.747, '75': 4.442, '90': 8.664, '95': 12.034}
+- changepoint probability 0.0594, regime age 43.5 min
+- agent weights: empirical 0.007, ewma 0.028, garch 0.096, har 0.180, bocpd 0.003, hmm 0.083, online_qr 0.166, lgbm 0.437
 
 ## Learning log
 
-- 2026-12-18 12:00 UTC: {"garch": {"alpha": 0.1455, "beta": 0.7557}, "hmm": {"sd_bp": [5.6, 9.53, 26.86], "stay": [0.937, 0.913, 0.74]}}
 - 2026-12-19 00:00 UTC: {"garch": {"alpha": 0.1618, "beta": 0.7525}, "hmm": {"sd_bp": [6.12, 11.03, 32.13], "stay": [0.954, 0.901, 0.689]}, "lgbm": {"challenger_loss": 0.24684, "champion_loss": 0.2468, "promoted": false}, "reversal_k3": {"challenger_loss": 0.48577, "challengers": 1, "chance_loss": 0.61297, "widened": false, "champion_loss": 0.48261, "promoted": false}, "reversal_k5": {"challenger_loss": 0.37451, "challengers": 3, "chance_loss": 0.48814, "widened": true, "champion_loss": 0.3744, "promoted": false}, "reversal_k8": {"challenger_loss": 0.27687, "challengers": 1, "chance_loss": 0.37271, "widened": false, "champion_loss": 0.2775, "promoted": true}, "reversal_k13": {"challenger_loss": 0.20615, "challengers": 1, "chance_loss": 0.2886, "widened": false, "champion_loss": 0.20457, "promoted": false}}
 - 2026-12-19 12:00 UTC: {"garch": {"alpha": 0.1638, "beta": 0.7526}, "hmm": {"sd_bp": [6.28, 12.27, 39.22], "stay": [0.967, 0.906, 0.52]}}
 - 2026-12-20 00:00 UTC: {"garch": {"alpha": 0.1774, "beta": 0.6828}, "hmm": {"sd_bp": [5.88, 12.4, 46.87], "stay": [0.969, 0.908, 0.393]}, "lgbm": {"challenger_loss": 0.22442, "champion_loss": 0.22444, "promoted": true}, "reversal_k3": {"challenger_loss": 0.49601, "challengers": 1, "chance_loss": 0.64761, "widened": false, "champion_loss": 0.49036, "promoted": false}, "reversal_k5": {"challenger_loss": 0.39695, "challengers": 1, "chance_loss": 0.54584, "widened": false, "champion_loss": 0.39564, "promoted": false}, "reversal_k8": {"challenger_loss": 0.32306, "challengers": 1, "chance_loss": 0.45914, "widened": false, "champion_loss": 0.32301, "promoted": false}, "reversal_k13": {"challenger_loss": 0.2558, "challengers": 1, "chance_loss": 0.37374, "widened": false, "champion_loss": 0.2554, "promoted": false}}
 - 2026-12-20 12:00 UTC: {"garch": {"alpha": 0.1737, "beta": 0.6988}, "hmm": {"sd_bp": [5.69, 12.6, 48.46], "stay": [0.972, 0.903, 0.362]}}
-- HMM volatility states (sd, bp per minute): [5.69, 12.6, 48.46], current probabilities: [0.285, 0.705, 0.01]
-- live generator: {'versions': 60, 'latest_effective': '2026-12-20 23:05 UTC', 'rows': 2880, 'fit_r2': {'logit_p': 0.254, 'l_abs': 0.558, 'l_hi': 0.599, 'l_lo': 0.585, 'b05': 0.576, 'b25': 0.56, 'b75': 0.542, 'b95': 0.576}}
-- goal tuner (multipliers that currently maximise the candle score): {'body_scale': 1.3, 'reach_scale': 1.2, 'ahead': [[1.3, 1.4], [1.3, 1.4], [1.3, 1.4], [1.3, 1.4], [1.3, 1.4], [1.3, 1.4], [1.3, 1.4], [1.2, 1.4], [1.3, 1.4], [1.3, 1.4], [1.3, 1.4], [1.3, 1.4], [1.3, 1.4], [1.2, 1.4]], 'cone_width': [1.734, 2.045, 2.563, 2.814, 3.215, 3.212, 3.581, 4.206, 4.443, 5.058, 5.4, 5.632, 5.856, 6.45]}
-- calibration offsets (in sigma): {'05': 0.086, '10': 0.112, '25': 0.01, '40': -0.042, '50': -0.02, '60': -0.038, '75': -0.07, '90': -0.132, '95': -0.106}
+- 2026-12-21 00:00 UTC: {"garch": {"alpha": 0.196, "beta": 0.6149}, "hmm": {"sd_bp": [5.49, 12.16, 55.55], "stay": [0.969, 0.902, 0.369]}, "lgbm": {"challenger_loss": 0.21727, "champion_loss": 0.21718, "promoted": false}, "reversal_k3": {"challenger_loss": 0.49919, "challengers": 1, "chance_loss": 0.65274, "widened": false, "champion_loss": 0.49356, "promoted": false}, "reversal_k5": {"challenger_loss": 0.41454, "challengers": 1, "chance_loss": 0.55631, "widened": false, "champion_loss": 0.4085, "promoted": false}, "reversal_k8": {"challenger_loss": 0.3321, "challengers": 1, "chance_loss": 0.46526, "widened": false, "champion_loss": 0.32972, "promoted": false}, "reversal_k13": {"challenger_loss": 0.25269, "challengers": 1, "chance_loss": 0.36646, "widened": false, "champion_loss": 0.25238, "promoted": false}}
+- HMM volatility states (sd, bp per minute): [5.49, 12.16, 55.55], current probabilities: [0.474, 0.513, 0.013]
+- live generator: {'versions': 60, 'latest_effective': '2026-12-21 01:55 UTC', 'rows': 2880, 'fit_r2': {'logit_p': 0.258, 'l_abs': 0.556, 'l_hi': 0.598, 'l_lo': 0.572, 'b05': 0.577, 'b25': 0.555, 'b75': 0.576, 'b95': 0.585}}
+- goal tuner (multipliers that currently maximise the candle score): {'body_scale': 1.3, 'reach_scale': 1.2, 'ahead': [[1.3, 1.4], [1.3, 1.4], [1.3, 1.4], [1.3, 1.4], [1.3, 1.4], [1.2, 1.4], [1.3, 1.4], [1.2, 1.4], [1.3, 1.4], [1.3, 1.4], [1.2, 1.4], [1.2, 1.4], [1.2, 1.4], [1.2, 1.4]], 'cone_width': [1.466, 1.835, 2.124, 2.476, 2.773, 3.187, 3.482, 3.852, 4.235, 4.632, 4.657, 4.667, 4.757, 5.344]}
+- calibration offsets (in sigma): {'05': 0.033, '10': 0.036, '25': -0.045, '40': -0.076, '50': -0.02, '60': -0.014, '75': -0.065, '90': -0.106, '95': -0.103}
